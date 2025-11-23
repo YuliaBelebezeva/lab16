@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../задание 2/задание 2.vcxproj" />
+  <Project Path="../задание2.1/задание2.1.vcxproj" />
+  <Project Path="../инд16/инд16.vcxproj" />
+  <Project Path="lab16.vcxproj" />
+</Solution>
